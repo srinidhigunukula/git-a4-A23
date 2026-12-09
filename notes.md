@@ -1,6 +1,6 @@
 # Study Group Notes
 ## Mathematics
-Notes coming soon.
+Algebra: quadratic equations and graphs.
 ## Physics
 Notes coming soon.
 ## Chemistry
