@@ -5,3 +5,9 @@ Algebra: quadratic equations and graphs.
 Notes coming soon.
 ## Chemistry
 Notes coming soon.
+
+
+
+
+## Summary
+These notes cover Mathematics, Physics, and Chemistry.
